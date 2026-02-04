@@ -142,10 +142,6 @@ The compiler uses standard exit codes:
 - `0` (EXIT_SUCCESS) - Compilation successful
 - `1` (EXIT_FAILURE) - Compilation failed (syntax error, file not found, etc.)
 
-## License
-
-[Add your license here]
-
 ## Contributing
 
 This is a learning project. Feel free to fork and experiment!
