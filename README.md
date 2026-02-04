@@ -149,3 +149,7 @@ This is a learning project. Feel free to fork and experiment!
 ## Acknowledgments
 
 Built as an educational compiler project to understand the fundamentals of compilation.
+
+Following this tutorial
+
+https://youtube.com/playlist?list=PLUDlas_Zy_qC7c5tCgTMYq2idyyT241qs&si=VdvYDiI9bzExjTX7
