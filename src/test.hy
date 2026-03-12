@@ -1,1 +1,1 @@
-return 12;
+exit 122;
